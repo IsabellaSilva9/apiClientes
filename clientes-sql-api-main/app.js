@@ -15,7 +15,7 @@ const PORT = 3000;
 app.use(express.json());
 
 // ============================================================
-// IMPORTAR ROTAS.
+// IMPORTAR ROTAS
 // ============================================================
 
 // Importar as rotas de clientes
